@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tienda Online</title>
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="icon" href="https://picsum.photos/64" />
+</head>
+
+<body>
+  <header class="site-header">
+    <h1 class="brand">Tienda Online</h1>
+    <button id="openFilters" class="btn primary" type="button" aria-haspopup="dialog" aria-controls="filtersModal"
+      aria-expanded="false">Filtros</button>
+  </header>
+
+  <main id="app" class="container" aria-live="polite"></main>
+
+  <footer class="site-footer">
+    <small>© 2024 Tienda Online. Todos los derechos reservados.</small>
+  </footer>
+
+  <dialog id="filtersModal" class="modal" aria-labelledby="filtersTitle">
+    <form id="filtersForm" method="dialog" class="filters">
+      <h2 id="filtersTitle">Filtros</h2>
+
+      <label for="sellerFilter">Vendedor</label>
+      <select id="sellerFilter" name="seller"></select>
+
+      <label for="priceFilter">Precio máximo (€)</label>
+      <input id="priceFilter" name="maxPrice" type="number" min="0" placeholder="p. ej. 500" />
+
+      <label for="minStars">Valoración mínima</label>
+      <input id="minStars" name="minStars" type="number" min="0" max="5" step="0.1" placeholder="p. ej. 4" />
+
+      <div class="actions">
+        <button id="applyFilters" class="btn primary" type="submit">Aplicar</button>
+        <button id="clearButton" class="btn ghost" type="button">Limpiar</button>
+        <button id="closeFilters" class="btn" type="button">Cerrar</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="./script.js" defer></script>
+</body>
+
+</html>
